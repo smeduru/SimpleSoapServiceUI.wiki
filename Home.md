@@ -1,29 +1,35 @@
+# Simple Soap Service UI
+
 Welcome to the SimpleSoapServiceUI wiki!
 
 This is a web application for testing SOAP services. The code is developed using Spring boot and Angular JS. Once  
 
-Screen Shots:
+## Screen Shots
 
 ![SimpleSoapServiceUI1](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-1.PNG)
+
 ![SimpleSoapServiceUI2](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-2.PNG)
+
 ![SimpleSoapServiceUI3](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-3.PNG)
-Helpful Hints:
-1 Works on JDK 1.8 and up
-2 If the back end web services are running on JDK 1.6 version, please pass "-Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"" to make it work using JDK 1.8 SimpleSoapServiceUI.
-3 If endpoint URL are pointing to https, please use "-Djavax.net.ssl.trustStore=./cacerts"
-4 Server port can be changed using "-Dserver.port=9092" command.
-5 It uses Basic authentication on the SOAP requests. Create application.properties file and add basic header as follows.
+
+## Helpful Hints
+
+* Works on JDK 1.8 and up
+* If the back end web services are running on JDK 1.6 version, please pass "-Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"" to make it work using JDK 1.8 SimpleSoapServiceUI.
+* If endpoint URL are pointing to https, please use "-Djavax.net.ssl.trustStore=./cacerts"
+*Server port can be changed using "-Dserver.port=9092" command.
+* It uses Basic authentication on the SOAP requests. Create application.properties file and add basic header as follows.
   http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk
 
-How to make a build:
+## How to make a build
 
-1 gradle clean
-2 gradle build (Generates the JAR file in to build/libs folder)
-3 Run the server using the following command.
+* gradle clean
+* gradle build (Generates the JAR file in to build/libs folder)
+* Run the server using the following command.
   ~/jre1.8.0_65/bin/java -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar
-4 If SOAP services are running on JDK 1.6,
+* If SOAP services are running on JDK 1.6,
   ~/jre1.8.0_65/bin/java -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar 
-5 To work with HTTPS, use -Djavax.net.ssl.trutstore command line argument.
+* To work with HTTPS, use -Djavax.net.ssl.trutstore command line argument.
    ~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar 
 
 
