@@ -60,8 +60,15 @@ This is a web application for testing SOAP services. The code is developed using
 
 This Web application is using code mirror for syntax highlighting the XMLs. Both payload and XML response fields support following keyboard short cuts.
 
-* F11 : Maximize the screen
-* Esc: Minimize the screen
-* Ctrl + J: Matching Tag
-* Ctrl + Q: Folding elements
-* Ctrl + F: Search
+_F11 : Maximize the screen_  
+_Esc: Minimize the screen_  
+_Ctrl + J: Matching Tag_  
+_Ctrl + Q: Folding elements_  
+_Ctrl + F: Search_  
+_Ctrl-F / Cmd-F: Start searching_  
+_Ctrl-G / Cmd-G: Find next_  
+_Shift-Ctrl-G / Shift-Cmd-G: Find previous_  
+_Shift-Ctrl-F / Cmd-Option-F : Replace_  
+_Shift-Ctrl-R / Shift-Cmd-Option-F : Replace all_  
+_Alt-F : Persistent search (dialog doesn't autoclose, enter to find next, Shift-Enter to find previous)_  
+_Alt-G : Jump to line_  
