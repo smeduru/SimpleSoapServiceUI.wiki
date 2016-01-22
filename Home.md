@@ -58,7 +58,7 @@ This is a web application for testing SOAP services. The code is developed using
 
 ## Keyboard Short Cuts
 
-This Web application is using code mirror for syntax highlighting the XMLs. Both Payload and XML Response fields support following keyboard short cuts.
+This Web application is using code mirror for syntax highlighting the XMLs. Both payload and XML response fields support following keyboard short cuts.
 
 * F11 : Maximize the screen
 * Esc: Minimize the screen
