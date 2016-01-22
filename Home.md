@@ -44,3 +44,13 @@ This is a web application for testing SOAP services. The code is developed using
    
        _~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_ 
 * Access the application using http://host:port
+
+## Keyboard Short Cuts
+
+Webapplication is using codemirror for syntax highlighting XMLs. Both Payload and XML Response fields support following keyboard short cuts.
+
+* F11 : Maximize the screen.
+* Esc: Minimize the screen.
+* Ctrl + J: Matching Tag
+* Ctrl + Q: Folding elements
+* Ctrl + F: Search
