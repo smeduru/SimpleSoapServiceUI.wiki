@@ -27,7 +27,13 @@ This is a web application for testing SOAP services. The code is developed using
 * Default port is 8080 for the tomcat server. Server port can be changed using 
 
       -Dserver.port=9092
-* It uses Basic authentication on the SOAP requests. Create application.properties file and add basic header as follows.
+* It uses Basic authentication on the SOAP requests. You can pass the commandline argument as follows.
+
+      -Dhttp.auth.header="Basic cnNwYWN1aTpAUGFzc3dvcmQx"
+
+   OR 
+
+   Create application.properties file and add basic header as follows. Please check Spring Boot document to find how to override the properties.
     
       _http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk_
 
