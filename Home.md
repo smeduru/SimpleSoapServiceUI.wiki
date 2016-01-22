@@ -6,12 +6,12 @@ This is a web application for testing SOAP services. The code is developed using
 
 ## Screen Shots
 
-![SimpleSoapServiceUI1](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-1.PNG)
-
-![SimpleSoapServiceUI2](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-2.PNG)
-
-![SimpleSoapServiceUI3](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-3.PNG)
-
+![SimpleSoapServiceUI1](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-1.PNG) 
+  
+![SimpleSoapServiceUI2](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-2.PNG) 
+  
+![SimpleSoapServiceUI3](https://github.com/smeduru/SimpleSoapServiceUI/blob/master/src/main/resources/static/images/s3ui-3.PNG) 
+  
 ## Helpful Hints
 
 * Works on JDK 1.8 and up
