@@ -29,7 +29,7 @@ This is a web application for testing SOAP services. The code is developed using
       `-Dserver.port=9092`
 * It uses Basic authentication on the SOAP requests. You can pass the spring boot argument as follows. This is spring boot command line argument, not JVM argument.
 
-      `--http.auth.header="Basic cnNwYWN1aTpAUGFzc3dvcmQx"`
+      `--http.auth.header="Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk"`
 
    OR 
 
