@@ -43,3 +43,4 @@ This is a web application for testing SOAP services. The code is developed using
 * To work with HTTPS, use -Djavax.net.ssl.trutstore command line argument.
    
        _~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_ 
+* Access the application using http://host:port
