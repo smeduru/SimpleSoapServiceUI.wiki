@@ -23,7 +23,8 @@ This is a web application for testing SOAP services. The code is developed using
 * If endpoint URL are pointing to https, import SSL Cert in to cacerts and then please use 
 
       -Djavax.net.ssl.trustStore=./cacerts
-* Server port can be changed using 
+* Generated JAR contains embedded tomcat server.
+* Default port is 8080 for the tomcat server. Server port can be changed using 
 
       -Dserver.port=9092
 * It uses Basic authentication on the SOAP requests. Create application.properties file and add basic header as follows.
