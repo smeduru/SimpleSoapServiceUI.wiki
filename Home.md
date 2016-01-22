@@ -17,7 +17,7 @@ This is a web application for testing SOAP services. The code is developed using
 * Works on JDK 1.8 and up
 * If the back end web services are running on JDK 1.6 version, please pass 
 
-     `-Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"`
+    `-Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"`
 
    to make it work if JDK 1.8 is being used.
 * If endpoint URL are pointing to https, import SSL Cert in to cacerts and then please use 
@@ -60,8 +60,8 @@ This is a web application for testing SOAP services. The code is developed using
 
 This Web application is using code mirror for syntax highlighting the XMLs. Both Payload and XML Response fields support following keyboard short cuts.
 
-* F11 : Maximize the screen.
-* Esc: Minimize the screen.
+* F11 : Maximize the screen
+* Esc: Minimize the screen
 * Ctrl + J: Matching Tag
 * Ctrl + Q: Folding elements
 * Ctrl + F: Search
