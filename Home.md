@@ -15,11 +15,15 @@ This is a web application for testing SOAP services. The code is developed using
 ## Helpful Hints
 
 * Works on JDK 1.8 and up
-* If the back end web services are running on JDK 1.6 version, please pass "-Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"" to make it work using JDK 1.8 SimpleSoapServiceUI.
-* If endpoint URL are pointing to https, please use "-Djavax.net.ssl.trustStore=./cacerts"
-*Server port can be changed using "-Dserver.port=9092" command.
+* If the back end web services are running on JDK 1.6 version, please pass 
+    -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" 
+to make it work using JDK 1.8 SimpleSoapServiceUI.
+* If endpoint URL are pointing to https, please use 
+    -Djavax.net.ssl.trustStore=./cacerts
+*Server port can be changed using 
+    -Dserver.port=9092
 * It uses Basic authentication on the SOAP requests. Create application.properties file and add basic header as follows.
-  http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk
+    http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk
 
 ## How to make a build
 
