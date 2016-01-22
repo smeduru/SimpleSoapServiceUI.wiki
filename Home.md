@@ -2,7 +2,7 @@
 
 Welcome to the SimpleSoapServiceUI wiki!
 
-This is a web application for testing SOAP services. The code is developed using Spring boot and Angular JS. 
+This is a web application for testing SOAP services. The code is developed using Spring boot, Angular JS and CodeMirror. 
 
 ## Screen Shots
 
