@@ -17,25 +17,25 @@ This is a web application for testing SOAP services. The code is developed using
 * Works on JDK 1.8 and up
 * If the back end web services are running on JDK 1.6 version, please pass 
 
-     -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"
+     `-Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"`
 
    to make it work if JDK 1.8 is being used.
 * If endpoint URL are pointing to https, import SSL Cert in to cacerts and then please use 
 
-      -Djavax.net.ssl.trustStore=./cacerts
+      `-Djavax.net.ssl.trustStore=./cacerts`
 * Generated JAR contains embedded tomcat server.
 * Default port is 8080 for the tomcat server. Server port can be changed using 
 
-      -Dserver.port=9092
-* It uses Basic authentication on the SOAP requests. You can pass the commandline argument as follows.
+      `-Dserver.port=9092`
+* It uses Basic authentication on the SOAP requests. You can pass the spring boot argument as follows. This is spring boot command line argument, not JVM argument.
 
-      -Dhttp.auth.header="Basic cnNwYWN1aTpAUGFzc3dvcmQx"
+      `--http.auth.header="Basic cnNwYWN1aTpAUGFzc3dvcmQx"`
 
    OR 
 
    Create application.properties file and add basic header as follows. Please check Spring Boot document to find how to override the properties.
     
-      _http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk_
+      `http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk`
 
 ## How to make a build
 
@@ -43,14 +43,18 @@ This is a web application for testing SOAP services. The code is developed using
 * gradle build (Generates the _JAR _file in to _build/libs _folder)
 * Run the server using the following command.
   
-     _~/jre1.8.0_65/bin/java -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_
+     `~/jre1.8.0_65/bin/java -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar`
 * If SOAP services are running on JDK 1.6,
 
-      _~/jre1.8.0_65/bin/java -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_
+      `~/jre1.8.0_65/bin/java -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar`
 * To work with HTTPS, use -Djavax.net.ssl.trutstore command line argument.
    
-       _~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_ 
+       `~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar` 
 * Access the application using http://host:port
+
+* Example:
+
+`nohup ~/jre1.8.0_65/bin/java -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" -Djavax.net.ssl.trustStore=./cacerts -jar  ./SimpleSoapServiceUI-1.0.jar --server.port=9092 --http.auth.header="Basic cnNwYWN1aTpAUGFzc3dvcmQx"  2>&1 &`
 
 ## Keyboard Short Cuts
 
