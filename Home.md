@@ -52,7 +52,7 @@ This is a web application for testing SOAP services. The code is developed using
        `~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar` 
 * Access the application using http://host:port
 
-* Example:
+## Example
 
 `nohup ~/jre1.8.0_65/bin/java -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" -Djavax.net.ssl.trustStore=./cacerts -jar  ./SimpleSoapServiceUI-1.0.jar --server.port=9092 --http.auth.header="Basic cnNwYWN1aTpAUGFzc3dvcmQx"  2>&1 &`
 
