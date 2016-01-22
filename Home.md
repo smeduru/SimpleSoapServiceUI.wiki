@@ -2,7 +2,7 @@
 
 Welcome to the SimpleSoapServiceUI wiki!
 
-This is a web application for testing SOAP services. The code is developed using Spring boot and Angular JS. Once  
+This is a web application for testing SOAP services. The code is developed using Spring boot and Angular JS. 
 
 ## Screen Shots
 
@@ -16,24 +16,30 @@ This is a web application for testing SOAP services. The code is developed using
 
 * Works on JDK 1.8 and up
 * If the back end web services are running on JDK 1.6 version, please pass 
-    -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" 
-to make it work using JDK 1.8 SimpleSoapServiceUI.
-* If endpoint URL are pointing to https, please use 
-    -Djavax.net.ssl.trustStore=./cacerts
-*Server port can be changed using 
-    -Dserver.port=9092
+
+     -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"
+
+   to make it work if JDK 1.8 is being used.
+* If endpoint URL are pointing to https, import SSL Cert in to cacerts and then please use 
+
+      -Djavax.net.ssl.trustStore=./cacerts
+* Server port can be changed using 
+
+      -Dserver.port=9092
 * It uses Basic authentication on the SOAP requests. Create application.properties file and add basic header as follows.
-    http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk
+    
+      _http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk_
 
 ## How to make a build
 
 * gradle clean
-* gradle build (Generates the JAR file in to build/libs folder)
+* gradle build (Generates the _JAR _file in to _build/libs _folder)
 * Run the server using the following command.
-  ~/jre1.8.0_65/bin/java -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar
+  
+     _~/jre1.8.0_65/bin/java -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_
 * If SOAP services are running on JDK 1.6,
-  ~/jre1.8.0_65/bin/java -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar 
+
+      _~/jre1.8.0_65/bin/java -Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1" -Dserver.port=9092 -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_
 * To work with HTTPS, use -Djavax.net.ssl.trutstore command line argument.
-   ~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar 
-
-
+   
+       _~/jre1.8.0_65/bin/java -Dserver.port=9092 -Djavax.net.ssl.trustStore=./cacerts -jar SimpleSoapServiceUI-0.1-SNAPSHOT.jar_ 
