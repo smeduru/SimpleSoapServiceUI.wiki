@@ -37,7 +37,7 @@ This is a web application for testing SOAP services. The code is developed using
     
       `http.auth.header=Basic dGVzdHVzZXI6dGVzdHBhc3N3b3Jk`
 
-* Payload can be tuned according to your requirements by using Tuneup Payload. (You need to customize angularjs code based on your requirements)
+* Payload can be tuned according to your requirements by using "Tuneup Payload" button. (You need to customize angularjs code based on your requirements)
 
 ## How to make a build
 
