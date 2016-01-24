@@ -20,7 +20,7 @@ This is a web application for testing SOAP services. The code is developed using
     `-Dhttps.protocols="TLSv1" -Djdk.tls.client.protocols="TLSv1"`
 
    to make it work if JDK 1.8 is being used.
-* If endpoint URL are pointing to https, import SSL Cert in to cacerts and then please use 
+* If endpoint URL are pointing to https, import SSL Cert in to cacerts and then use 
 
       `-Djavax.net.ssl.trustStore=./cacerts`
 * Generated JAR contains embedded tomcat server.
